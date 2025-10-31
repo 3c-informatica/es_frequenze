@@ -1,0 +1,8 @@
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\bin\Debug\es_frequenza_emanuelAndru.exe.config
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\bin\Debug\es_frequenza_emanuelAndru.exe
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\bin\Debug\es_frequenza_emanuelAndru.pdb
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\obj\Debug\es_frequenza_emanuelAndru.csproj.AssemblyReference.cache
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\obj\Debug\es_frequenza_emanuelAndru.csproj.CoreCompileInputs.cache
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\obj\Debug\es_frequenza_emanuelAndru.exe
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\obj\Debug\es_frequenza_emanuelAndru.pdb
+C:\Users\Emanuel\Desktop\es__frequenze\es_frequenza_emanuelAndru\es_frequenza_emanuelAndru\obj\Debug\es_frequenza_emanuelAndru.exe.config
